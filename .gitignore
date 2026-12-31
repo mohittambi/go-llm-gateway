@@ -1,0 +1,32 @@
+# Build output
+/bin/
+/dist/
+*.exe
+*.exe`
+*.dll
+*.so
+*.dylib
+
+# Test and profiling output
+*.test
+*.out
+coverage.*
+*.prof
+
+# Local Go workspace files
+go.work
+go.work.sum
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Editor and operating system files
+.idea/
+.vscode/
+*.swp
+*.swo
+*`
+.DS_Store
+Thumbs.db
